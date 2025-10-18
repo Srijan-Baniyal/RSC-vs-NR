@@ -1,0 +1,33 @@
+{
+  "name": "kl",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "build:analyze": "ANALYZE=true next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "lodash": "^4.17.21",
+    "marked": "^16.4.1",
+    "next": "15.5.6",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.1",
+    "@next/bundle-analyzer": "^15.5.6",
+    "@tailwindcss/postcss": "4.1.14",
+    "@types/lodash": "^4.17.20",
+    "@types/node": "24.8.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "eslint": "9.38.0",
+    "eslint-config-next": "15.5.6",
+    "tailwindcss": "4.1.14",
+    "typescript": "5.9.3"
+  }
+}
